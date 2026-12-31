@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/familiar-hero-dark.svg">
-  <img alt="Pixel art of Fennel, a hatchling tide otter, in a forest clearing with Taufik Nur H. Asleep until the next contribution. 100 contributions in the last year, and 1 fireflies for 1 active days in the last thirty." src="./assets/familiar-hero-light.svg" width="100%">
+  <img alt="Pixel art of Fennel, a hatchling tide otter, in a forest clearing with Taufik Nur Hidayah. Asleep until the next contribution. 100 contributions in the last year, and 1 fireflies for 1 active days in the last thirty." src="./assets/familiar-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -58,7 +58,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/familiar-quest-dark.svg">
-  <img alt="Quest log contribution map for Taufik Nur Hidayah (Fhixx). 100 contributions in the last year across 38 active days. Peak day: 15 Oct 2026 with 13 contributions. Longest streak: 3 days." src="./assets/familiar-quest-light.svg" width="100%">
+  <img alt="Quest log contribution map for Taufik Nur Hidayah (Fhixx). 104 contributions in the last year across 39 active days. Peak day: 15 Oct 2026 with 13 contributions. Longest streak: 3 days." src="./assets/familiar-quest-light.svg" width="100%">
 </picture>
 </p>
 

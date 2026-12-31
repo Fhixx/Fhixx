@@ -1,0 +1,53 @@
+name: Update profile README
+
+on:
+  schedule:
+    # Runs once a day at 01:17 UTC (08:17 WIB)
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  refresh-familiar:
+    name: Refresh Familiar artwork
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Update hero, care card, and end card
+        uses: Dr-At0mic/README-Templates@v1.9.1
+
+  refresh-quest:
+    name: Refresh Quest log
+    needs: refresh-familiar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Regenerate Quest log SVGs
+        run: node scripts/update-quest.mjs
+
+      - name: Commit changes if updated
+        run: |
+          if git diff --quiet assets/familiar-quest-dark.svg assets/familiar-quest-light.svg README.md; then
+            echo "Quest log is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/familiar-quest-dark.svg assets/familiar-quest-light.svg README.md
+          git commit -m "Refresh Quest log contributions"
+          git push

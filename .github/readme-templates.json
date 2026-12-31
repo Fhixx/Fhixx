@@ -1,0 +1,27 @@
+{
+  "about": "Settings for the daily README refresh of Familiar artwork (hero, panel, end).",
+  "version": 1,
+  "template": "familiar",
+  "readmeSha": "",
+  "fields": {
+    "name": "Taufik Nur Hidayah",
+    "headline": "Github Hebat, Github Terbaik",
+    "location": "",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "",
+    "links": [],
+    "sponsorWall": false,
+    "sponsorBadge": false,
+    "templateData": {
+      "familiar": {}
+    },
+    "featured": [
+      "projek_kp",
+      "ParkSmart_Prak_Mobile",
+      "Responsi_Prak_Mobile",
+      "flutter_project"
+    ]
+  }
+}
